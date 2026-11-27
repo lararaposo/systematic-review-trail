@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "Systematic Review Trail: A web tool for systematic literature reviews with AI-use logging"
+version: 1.0.0
+date-released: 2026-11-27   # UPDATE: date of the GitHub release
+doi: 10.5281/zenodo.XXXXXXX # UPDATE after the first release (use the Concept DOI)
+license: MIT
+url: "https://garagemdeinovacao.com.br/ferramentas/rsl/en/"
+repository-code: "https://github.com/lararaposo/systematic-review-trail"
+abstract: >-
+  Free web tool, running entirely in the browser, that guides a systematic
+  literature review through ten stages (project, research question, protocol,
+  search, selection, bibliometric analysis, lexicometric analysis, coding and
+  synthesis, research agenda and report). At each stage it offers guidance and
+  prompts for the ethical use of AI and logs each use (tool, version, date,
+  purpose, prompt, data entered and human verification), classifying it in a
+  traffic-light scheme based on guidance from Springer Nature, COPE and ICMJE.
+  It generates a report, a methodology draft, an AI use statement and APA
+  references. English version of the Trilha da Revisão Sistemática.
+authors:
+  - family-names: Raposo
+    given-names: Larissa
+    orcid: "https://orcid.org/0000-0001-8405-1224"
+    affiliation: "Escola Superior de Propaganda e Marketing (ESPM)"
+keywords:
+  - systematic literature review
+  - artificial intelligence
+  - generative AI disclosure
+  - research integrity
+  - SPAR-4-SLR
+  - PRISMA 2020
+  - bibliometrics
+  - lexicometrics
+  - research methods
+references:
+  - type: software
+    title: "Trilha da Revisão Sistemática: ferramenta web para revisão sistemática da literatura com registro do uso de IA"
+    authors:
+      - family-names: Raposo
+        given-names: Larissa
+    year: 2026
+    doi: 10.5281/zenodo.24587204
+  - type: software
+    title: "Script completo para análise bibliométrica no R com Bibliometrix"
+    authors:
+      - family-names: Raposo
+        given-names: Larissa
+    year: 2026
+    doi: 10.5281/zenodo.23069611

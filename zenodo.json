@@ -1,0 +1,44 @@
+{
+  "title": "Systematic Review Trail: A web tool for systematic literature reviews with AI-use logging",
+  "upload_type": "software",
+  "description": "<p>Free web tool, running entirely in the browser, that guides a systematic literature review (SLR) through ten stages: project, research question (CIMO or SPICE), protocol (SPAR-4-SLR or PRISMA 2020), search, selection (with flow diagram and Cohen's kappa), bibliometric analysis, lexicometric analysis, coding and synthesis (IMO, ADO, 6W, TCCM), research agenda and report.</p><p>At each stage, the tool offers guidance and ready-to-copy prompts for the ethical use of artificial intelligence and logs each use (type of AI, tool, version, date, purpose, prompt, data entered and human verification), classifying it in a traffic-light scheme (green, amber, red) based on guidance from Springer Nature, COPE and ICMJE. It generates a report, a methodology draft and an AI use statement, as well as APA 7 references. Project content never leaves the browser.</p><p>English version of the <em>Trilha da Revisão Sistemática</em> (https://doi.org/10.5281/zenodo.24587204), developed for the course <em>Using AI in systematic literature reviews: applications, limits and good practices in scientific research</em>. Online: https://garagemdeinovacao.com.br/ferramentas/rsl/en/</p>",
+  "creators": [
+    {
+      "name": "Raposo, Larissa",
+      "affiliation": "Escola Superior de Propaganda e Marketing (ESPM)",
+      "orcid": "0000-0001-8405-1224"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng",
+  "version": "1.0.0",
+  "keywords": [
+    "systematic literature review",
+    "artificial intelligence",
+    "generative AI disclosure",
+    "research integrity",
+    "SPAR-4-SLR",
+    "PRISMA 2020",
+    "bibliometrics",
+    "lexicometrics",
+    "research methods"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24587204",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://garagemdeinovacao.com.br/ferramentas/rsl/en/",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "10.5281/zenodo.23069611",
+      "relation": "references",
+      "resource_type": "software"
+    }
+  ]
+}
