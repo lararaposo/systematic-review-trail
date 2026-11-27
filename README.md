@@ -6,7 +6,7 @@
 
 **A free web tool that guides a systematic literature review (SLR) step by step, from the research question to the research agenda, with a structured log of every use of artificial intelligence for the final disclosure statement.**
 
-Use it online: <https://garagemdeinovacao.com.br/ferramentas/rsl/en/>
+Use it online: [https://garagemdeinovacao.com.br/ferramentas/rsl/en/](https://garagemdeinovacao.com.br/ferramentas/slr/)
 
 The Systematic Review Trail is the English version of the *Trilha da Revisão Sistemática* ([Portuguese repository](https://github.com/lararaposo/trilha-revisao-sistematica) · [DOI 10.5281/zenodo.24587204](https://doi.org/10.5281/zenodo.24587204)). It was developed by Prof. [Larissa Raposo](https://www.linkedin.com/in/lararaposo/) for the course *Using AI in systematic literature reviews: applications, limits and good practices in scientific research*, and was built for literature reviews in the applied social sciences. At each stage it explains what to do, shows how AI can help ethically (with ready-to-copy prompts and links to tools), states what should not be delegated to AI and logs each use. At the end it generates the report, a draft of the methodology section, the AI use statement and the reference list.
 
@@ -22,7 +22,6 @@ The Systematic Review Trail is the English version of the *Trilha da Revisão Si
 - [AI use log and traffic light](#ai-use-log-and-traffic-light)
 - [Files generated](#files-generated)
 - [Architecture](#architecture)
-- [Running and deploying](#running-and-deploying)
 - [Data format](#data-format)
 - [Methodological foundations](#methodological-foundations)
 - [Limitations](#limitations)
@@ -119,17 +118,6 @@ The Trail is a **single-page application in one HTML file**, with no build step,
 The JavaScript (a strict-mode IIFE) is organised into: reference content (`STEPS`, `QFW`, `CFW`, `FINS`, `SEM`, `GUIA`, `REFS`), state (`blank()`, `merge()`, `touch()`, saved in `localStorage` under `trilha-revisao-en:v1`), form helpers, calculations (`kappa()`, `flow()`), text generation (`metodologia()`, `declaracao()`, `buildMD()`, `buildRefs()`), spreadsheets (`buildXlsx()`, `readXlsx()`, `parseCSV()`), interface (`render()`, hash routing) and files (`offerFile()`, `importFile()`). Variable names are in Portuguese because the code is shared with the Portuguese version.
 
 External dependencies: Google Analytics (`gtag.js`), loaded only with a configured `GA_ID` and the visitor's consent, and the League Spartan, Didact Gothic and IBM Plex Mono fonts from Google Fonts. Without them, the tool works normally with system fonts.
-
-## Running and deploying
-
-No installation. Open `index.html` in a modern browser, or serve the folder locally:
-
-```bash
-python3 -m http.server 8000
-# then open http://localhost:8000
-```
-
-To publish it, copy `index.html` to any static host: GitHub Pages (*Settings → Pages*, branch `main`, root folder), your own server, Netlify, Vercel or Cloudflare Pages.
 
 ## Data format
 
